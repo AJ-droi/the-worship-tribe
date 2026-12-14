@@ -1,0 +1,18 @@
+// Photos supplied by the client, in /public/images.
+export const images = {
+  "worship-standing": { src: "/images/worship-standing.jpg", alt: "The congregation standing in worship at a Sunday Night Service", position: "center 40%" },
+  congregation: { src: "/images/congregation.jpg", alt: "People gathered at The Worship Tribe Sunday service", position: "center" },
+  preaching: { src: "/images/preaching.jpg", alt: "A minister preaching with the worship team behind him", position: "center 30%" },
+  drummer: { src: "/images/drummer.jpg", alt: "A young drummer playing during worship", position: "center 30%" },
+  "prayer-ministry": { src: "/images/prayer-ministry.jpg", alt: "Ministers praying for members of the congregation", position: "center 30%" },
+  testimony: { src: "/images/testimony.jpg", alt: "Members of the congregation sharing together at the front", position: "center 30%" },
+  "service-view": { src: "/images/service-view.jpg", alt: "View of the worship team from the congregation", position: "center" },
+  pulpit: { src: "/images/pulpit.jpg", alt: "A minister speaking from the pulpit", position: "center 30%" },
+  "worship-team": { src: "/images/worship-team.jpg", alt: "Singers and musicians leading worship", position: "center 35%" },
+  "prayer-group": { src: "/images/prayer-group.jpg", alt: "A small group praying together", position: "center 40%" },
+  "gathering-hall": { src: "/images/gathering-hall.jpg", alt: "A community gathering in a large hall", position: "center" },
+  "worship-leader": { src: "/images/worship-leader.jpg", alt: "A worship leader singing into a microphone", position: "center 25%" },
+  worshipper: { src: "/images/worshipper.jpg", alt: "A woman worshipping with her hand raised", position: "center 30%" },
+} as const;
+
+export type ImageKey = keyof typeof images;
