@@ -183,15 +183,50 @@ export const leadership = {
       role: "Founder and Lead Minister",
       bio:
         "Rev. Seyi Israel is a pastor, teacher, worship leader, singer and songwriter with a passion for God's presence and raising authentic worshippers. He leads The Worship Tribe with a vision to build a community rooted in worship, prayer, the Word of God and genuine Christian fellowship.",
-      photo: "", // TODO: add a portrait, e.g. "/images/leaders/seyi-israel.jpg"
+      photo: "/images/leaders/seyi-israel.jpg",
     },
     {
       name: "Rev. Emmanuel Awipi",
       role: "Worship Tribe Music Lead",
       bio: "Provides leadership for the music and worship expression of the ministry.",
-      photo: "", // TODO: add a portrait
+      photo: "/images/leaders/emmanuel-awipi.jpg",
     },
   ],
+};
+
+// "About Rev. Seyi Israel" section (copy supplied by the client, 30 Dec 2026).
+export const pastor = {
+  eyebrow: "Our Founder",
+  title: "About Rev. Seyi Israel",
+  photo: "/images/leaders/rev-seyi-israel-lectern.jpg",
+  paragraphs: [
+    "Rev. Seyi Israel is a Christian minister, pastor, worship leader and the founder of The Worship Tribe, a ministry established with a passion for creating an atmosphere where people can encounter God through authentic worship, the Word and the ministry of the Holy Spirit.",
+    "With a heart devoted to God's presence and a commitment to the advancement of the Gospel, Rev. Seyi Israel carries a vision of seeing lives transformed, hearts renewed and believers drawn into a deeper relationship with Jesus Christ.",
+    "His ministry is centred on the conviction that worship is more than music or a Sunday gathering; it is a lifestyle, a spiritual expression of surrender and an invitation to experience the reality of God's presence.",
+  ],
+  vision: {
+    title: "The Vision: The Worship Tribe",
+    paragraphs: [
+      "As the founder of The Worship Tribe, Rev. Seyi Israel leads a worship movement built around the vision of Filling the Thirsty Soul.",
+      "The Worship Tribe exists to create meaningful opportunities for people to encounter God through worship, spiritual fellowship and the expression of faith.",
+      "Through worship gatherings, musical ministrations and ministry engagements, the vision is to cultivate an environment where individuals can reconnect with God, experience spiritual refreshing and grow in their walk with Christ.",
+      "At the heart of this vision is a desire to see worship restored to its rightful place: not merely as a musical experience, but as a genuine expression of devotion to God.",
+    ],
+  },
+  ministry: {
+    title: "Ministry and Leadership",
+    paragraphs: [
+      "Rev. Seyi Israel's leadership reflects a passion for bringing people together through worship and building an atmosphere that encourages spiritual growth.",
+    ],
+    intro: "His ministry embraces:",
+    points: [
+      { name: "Authentic Worship", text: "Encouraging genuine, Christ-centred worship." },
+      { name: "The Word of God", text: "Promoting biblical truth and spiritual maturity." },
+      { name: "Spiritual Renewal", text: "Creating opportunities for people to experience refreshing and renewed faith." },
+      { name: "Worship Development", text: "Encouraging musicians, singers and worship ministers to serve with excellence and spiritual understanding." },
+      { name: "Kingdom Advancement", text: "Using worship and ministry to reach lives with the message of Jesus Christ." },
+    ],
+  },
 };
 
 export const multicultural = {
@@ -229,13 +264,35 @@ export const media = {
   eyebrow: "Media and Resources",
   title: "Watch, listen and be encouraged",
   items: [
-    { name: "Worship Videos", text: "Watch worship sessions and special gatherings.", image: "worship-leader", href: "" },
+    { name: "Worship Videos", text: "Watch worship sessions and special gatherings.", image: "worship-leader", href: "https://www.youtube.com/@officialseyiisrael" },
     { name: "Messages and Teachings", text: "Biblical teachings, sermons and spiritual encouragement.", image: "pulpit", href: "" },
-    { name: "Photo Gallery", text: "Explore memories from our gatherings and events.", image: "worship-standing", href: "" },
-    { name: "Music", text: "Discover worship music and musical expressions from the ministry.", image: "service-view", href: "" },
+    { name: "Photo Gallery", text: "Explore memories from our gatherings and events.", image: "worship-standing", href: "/gallery" },
+    { name: "Music", text: "Discover worship music and musical expressions from the ministry.", image: "service-view", href: "https://open.spotify.com/artist/3IDJfcUO5QlnOGysjHSDOH" },
   ],
-  // TODO: add links (YouTube, gallery, SoundCloud/Spotify). Cards without a link show "Coming soon".
+  // TODO: add a link for Messages and Teachings. Cards without a link show "Coming soon".
 } as const;
+
+// Photos on /gallery, shown in this order. Files live in public/images/gallery.
+export const gallery = {
+  eyebrow: "Photo Gallery",
+  title: "Christmas Dinner & Love Feast Service",
+  intro: "Memories from our gatherings and events.",
+  photos: [
+    { src: "/images/gallery/gallery-1.jpg", width: 1600, height: 900, alt: "Families eating together around a table" },
+    { src: "/images/gallery/gallery-2.jpg", width: 1086, height: 1448, alt: "Jollof rice, chicken and drinks laid out on the serving table" },
+    { src: "/images/gallery/gallery-3.jpg", width: 1600, height: 900, alt: "Children sitting together enjoying their meal" },
+    { src: "/images/gallery/gallery-4.jpg", width: 1086, height: 1448, alt: "Two men greeting each other with a handshake" },
+    { src: "/images/gallery/gallery-5.jpg", width: 1448, height: 1086, alt: "A leader greeting guests at their table" },
+    { src: "/images/gallery/gallery-6.jpg", width: 1448, height: 1086, alt: "Members talking together beside a table" },
+    { src: "/images/gallery/gallery-7.jpg", width: 1086, height: 1448, alt: "A leader sharing a high five with a young person" },
+    { src: "/images/gallery/gallery-8.jpg", width: 1086, height: 1448, alt: "A full room of guests listening during the meal" },
+    { src: "/images/gallery/gallery-9.jpg", width: 1086, height: 1448, alt: "A speaker with a microphone at the lectern" },
+    { src: "/images/gallery/gallery-10.jpg", width: 1448, height: 1086, alt: "A speaker addressing guests from the front, with a keyboard player behind" },
+    { src: "/images/gallery/gallery-11.jpg", width: 1448, height: 1086, alt: "A leader speaking to families seated at tables" },
+    { src: "/images/gallery/gallery-12.jpg", width: 1448, height: 1086, alt: "A leader shaking hands with a guest at the table" },
+    { src: "/images/gallery/gallery-13.jpg", width: 1200, height: 1599, alt: "Flyer: Worship Tribe invites you to Christmas Dinner and Love Feast Service, Sunday 20th December 2026, 5:00 pm to 7:00 pm, Baby People, 3 Forman Street, Derby, DE1 1JQ" },
+  ],
+};
 
 export const prayer = {
   eyebrow: "Prayer Requests",

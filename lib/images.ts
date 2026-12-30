@@ -13,6 +13,9 @@ export const images = {
   "gathering-hall": { src: "/images/gathering-hall.jpg", alt: "A community gathering in a large hall", position: "center" },
   "worship-leader": { src: "/images/worship-leader.jpg", alt: "A worship leader singing into a microphone", position: "center 25%" },
   worshipper: { src: "/images/worshipper.jpg", alt: "A woman worshipping with her hand raised", position: "center 30%" },
+  "welcome-conversation": { src: "/images/welcome-conversation.jpg", alt: "A minister and a member speaking with microphones while a musician plays the keyboard", position: "center 40%" },
+  "love-feast-message": { src: "/images/love-feast-message.jpg", alt: "A minister speaking to families seated at tables during a gathering", position: "center" },
+  "love-feast-hall": { src: "/images/love-feast-hall.jpg", alt: "The Worship Tribe family sharing a meal together around tables", position: "center" },
 } as const;
 
 export type ImageKey = keyof typeof images;

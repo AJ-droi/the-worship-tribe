@@ -25,8 +25,9 @@ export default function Media() {
                 <span className="text-link">{m.href ? <>Explore <Arrow /></> : "Coming soon"}</span>
               </>
             );
+            const external = m.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {};
             return m.href ? (
-              <a key={m.name} href={m.href} className="media-card reveal" target="_blank" rel="noopener noreferrer">{inner}</a>
+              <a key={m.name} href={m.href} className="media-card reveal" {...external}>{inner}</a>
             ) : (
               <div key={m.name} className="media-card reveal">{inner}</div>
             );

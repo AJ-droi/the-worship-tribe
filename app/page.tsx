@@ -6,6 +6,7 @@ import About from "@/components/About";
 import Values from "@/components/Values";
 import Gatherings from "@/components/Gatherings";
 import Leadership from "@/components/Leadership";
+import Pastor from "@/components/Pastor";
 import Multicultural from "@/components/Multicultural";
 import Involved from "@/components/Involved";
 import Media from "@/components/Media";
@@ -32,6 +33,7 @@ export default function Home() {
       <Nav />
       <main id="main">
         <Hero />
+        <Pastor />
         <Welcome />
         <Ministries />
         <About />

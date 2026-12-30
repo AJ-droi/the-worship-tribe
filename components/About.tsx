@@ -12,7 +12,7 @@ export default function About() {
           {about.paragraphs.map((p) => <p key={p}>{p}</p>)}
         </div>
         <div className="split-media reveal">
-          <Photo name="preaching" className="ratio-4x5" />
+          <Photo name="welcome-conversation" className="ratio-4x5" />
         </div>
       </div>
 
