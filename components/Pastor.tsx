@@ -5,7 +5,7 @@ import { pastor } from "@/content/site";
 export default function Pastor() {
   const { vision, ministry } = pastor;
   return (
-    <section className="section section-tint pastor" id="pastor">
+    <section className="section pastor" id="pastor">
       <div className="container split reverse">
         <div className="split-text reveal">
           <p className="eyebrow">{pastor.eyebrow}</p>

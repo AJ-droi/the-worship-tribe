@@ -7,7 +7,7 @@ export const images = {
   "prayer-ministry": { src: "/images/prayer-ministry.jpg", alt: "Ministers praying for members of the congregation", position: "center 30%" },
   testimony: { src: "/images/testimony.jpg", alt: "Members of the congregation sharing together at the front", position: "center 30%" },
   "service-view": { src: "/images/service-view.jpg", alt: "View of the worship team from the congregation", position: "center" },
-  pulpit: { src: "/images/pulpit.jpg", alt: "A minister speaking from the pulpit", position: "center 30%" },
+  pulpit: { src: "/images/pulpit.jpg", alt: "A minister speaking from the pulpit", position: "center 16%" },
   "worship-team": { src: "/images/worship-team.jpg", alt: "Singers and musicians leading worship", position: "center 35%" },
   "prayer-group": { src: "/images/prayer-group.jpg", alt: "A small group praying together", position: "center 40%" },
   "gathering-hall": { src: "/images/gathering-hall.jpg", alt: "A community gathering in a large hall", position: "center" },

@@ -36,12 +36,12 @@ export default function Home() {
         <Hero />
         <Welcome />
         <Theme />
-        <Pastor />
-        <Ministries />
         <About />
         <Values />
+        <Ministries />
         <Gatherings />
         <Leadership />
+        <Pastor />
         <Multicultural />
         <Involved />
         <Media />

@@ -51,15 +51,19 @@ export const welcome = {
   closing: "Come as you are. Grow with us. Worship with us. Be part of the Tribe.",
 };
 
+// "Who We Are" copy supplied by the client, 31 Dec 2026.
 export const about = {
   eyebrow: "About Us",
   title: "Who We Are",
   paragraphs: [
-    "The Worship Tribe is a Christian worship and prayer ministry based in Derby, United Kingdom.",
-    "We are a community of believers united by our passion for God's presence and our desire to see lives transformed through authentic worship, prayer, discipleship and fellowship.",
-    "We believe that worship extends beyond the walls of a church building. It is expressed through how we live, how we love, how we serve and how we respond to God daily.",
-    "Our community brings together people from different nationalities, cultures, generations and backgrounds, creating a welcoming environment where everyone can grow in faith and discover their place in God's family.",
+    "At The Worship Tribe, we believe worship is more than singing songs; it is a lifestyle of wholehearted surrender, devotion and obedience to God. It is the expression of a heart that loves Him, seeks His presence and desires to live according to His Word.",
+    "Our foundation is rooted in the words of Jesus in John 4:23–24, where He declares that the Father is seeking true worshippers who will worship Him in spirit and in truth.",
+    "To worship in spirit is to connect with God from a sincere heart, allowing the Holy Spirit to lead and transform our lives. To worship in truth is to honour God according to His Word, reflecting His character and principles in our everyday living. We believe that genuine worship goes beyond music, instruments and gatherings; it must be evident in how we live, love and serve.",
+    "The Worship Tribe is a family of believers from different backgrounds, cultures and generations, united by a shared desire to know God more deeply and express our love for Him through worship, prayer, fellowship and service.",
+    "Our heart is to cultivate a community of genuine worshippers whose devotion extends beyond the church gathering into everyday life. We desire to see lives transformed, faith strengthened and communities impacted through the presence of God and the truth of His Word.",
+    "Whether you are exploring Christianity, seeking a spiritual family or longing for a deeper relationship with God, there is a place for you here. You do not have to be a singer or musician; you simply need a heart that desires God.",
   ],
+  closing: "The Worship Tribe – A family of worshippers, living in spirit and in truth.",
   vision: {
     title: "Our Vision",
     body:
@@ -189,6 +193,12 @@ export const leadership = {
       role: "Worship Tribe Music Lead",
       bio: "Provides leadership for the music and worship expression of the ministry.",
       photo: "/images/leaders/emmanuel-awipi.jpg",
+    },
+    {
+      name: "Pastor Labi Mebude",
+      role: "Chairman, Board of Trustees",
+      bio: "", // TODO: add a short bio
+      photo: "/images/leaders/labi-mebude.jpg",
     },
   ],
 };

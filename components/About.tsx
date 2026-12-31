@@ -10,6 +10,7 @@ export default function About() {
           <p className="eyebrow">{about.eyebrow}</p>
           <h2>{about.title}</h2>
           {about.paragraphs.map((p) => <p key={p}>{p}</p>)}
+          <p className="lead-strong">{about.closing}</p>
         </div>
         <div className="split-media reveal">
           <Photo name="welcome-conversation" className="ratio-4x5" />

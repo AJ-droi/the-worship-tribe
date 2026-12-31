@@ -24,8 +24,8 @@ npm run build && npm start
 | Privacy page | `app/privacy/page.tsx` (draft — client to review) |
 | Original copy | `copy.md` |
 
-Page order: Hero → Welcome → 2027 Theme → About Rev. Seyi Israel → What We Do (ministry slider) → Who We Are / Vision / Mission →
-Core Values → Services & Gatherings → Leadership → Multicultural Family → Get Involved →
+Page order: Hero → Welcome → 2027 Theme → Who We Are / Vision / Mission → Core Values →
+What We Do (ministry slider) → Services & Gatherings → Leadership → About Rev. Seyi Israel → Multicultural Family → Get Involved →
 Media & Resources → Prayer Requests → Contact (map) → closing call to action → Footer.
 
 ## Prayer request emails
