@@ -1,6 +1,7 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import Welcome from "@/components/Welcome";
+import Theme from "@/components/Theme";
 import Ministries from "@/components/Ministries";
 import About from "@/components/About";
 import Values from "@/components/Values";
@@ -33,8 +34,9 @@ export default function Home() {
       <Nav />
       <main id="main">
         <Hero />
-        <Pastor />
         <Welcome />
+        <Theme />
+        <Pastor />
         <Ministries />
         <About />
         <Values />

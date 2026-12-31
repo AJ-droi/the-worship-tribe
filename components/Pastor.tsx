@@ -14,7 +14,7 @@ export default function Pastor() {
         </div>
         <div className="split-media reveal">
           <div className="photo ratio-4x5">
-            <Image src={pastor.photo} alt="Rev. Seyi Israel smiling and holding a microphone at the lectern" fill sizes="(max-width: 900px) 100vw, 50vw" />
+            <Image src={pastor.photo} alt="Portrait of Rev. Seyi Israel" fill sizes="(max-width: 900px) 100vw, 50vw" />
           </div>
         </div>
       </div>

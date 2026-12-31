@@ -173,11 +173,8 @@ a:hover > .text-link svg, .text-link:hover svg { transform: translateX(4px); }
 .gather p { font-size: 15.5px; }
 .gather-when { display: flex; gap: 8px; align-items: center; color: var(--gold); font-size: 14px; font-weight: 600; letter-spacing: .04em; }
 .gather-note { font-style: italic; color: #9a9a9a; margin: 0; }
-.flyer { display: grid; grid-template-columns: 320px 1fr; gap: clamp(28px, 5vw, 64px); align-items: center; margin-top: clamp(64px, 8vw, 96px); padding-top: clamp(48px, 6vw, 72px); border-top: 1px solid rgba(255,255,255,.12); }
-.flyer img { width: 100%; height: auto; }
-.flyer-big { font-size: clamp(28px, 4vw, 48px); font-weight: 800; color: var(--white); line-height: 1.2; margin: 0; }
 @media (max-width: 1000px) { .gather-grid { grid-template-columns: repeat(2, 1fr); } .service { grid-template-columns: 1fr; } }
-@media (max-width: 640px) { .gather-grid { grid-template-columns: 1fr; } .flyer { grid-template-columns: 1fr; } .flyer img { max-width: 320px; } }
+@media (max-width: 640px) { .gather-grid { grid-template-columns: 1fr; } }
 
 /* Leadership */
 .leaders { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
@@ -191,6 +188,15 @@ a:hover > .text-link svg, .text-link:hover svg { transform: translateX(4px); }
 .leader-body .leader-role { font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 16px; }
 @media (max-width: 1000px) { .leaders { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .leader { grid-template-columns: 1fr; } .leader-photo { min-height: 0; aspect-ratio: 4 / 5; } .leader-photo img { object-position: top; } }
+
+/* Theme of the year */
+.theme { display: grid; grid-template-columns: minmax(0, 440px) 1fr; gap: clamp(36px, 6vw, 88px); align-items: center; }
+.theme-poster img { width: 100%; height: auto; }
+.theme h2 { font-size: clamp(38px, 5.6vw, 68px); }
+.theme-verse { margin: 0; padding-left: 24px; border-left: 3px solid var(--gold); }
+.theme-verse p { font-size: clamp(19px, 2vw, 24px); line-height: 1.5; color: var(--white); margin-bottom: .5em; }
+.theme-verse cite { font-style: normal; font-weight: 600; color: var(--gold); }
+@media (max-width: 900px) { .theme { grid-template-columns: 1fr; } .theme-poster { max-width: 440px; } }
 
 /* About the pastor */
 .pastor .vm-vision p:last-child { margin-bottom: 0; }

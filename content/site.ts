@@ -9,8 +9,7 @@ export const site = {
   description:
     "The Worship Tribe is a growing Christian community in Derby passionate about worship, prayer, fellowship and the presence of God. Join us every Sunday, 5:00 pm – 7:00 pm.",
   url: "https://theworshiptribe.org", // TODO: confirm the real domain
-  // TODO: add the official ministry email address
-  email: "",
+  email: "info@theworshiptribe.org",
   // TODO: add official Instagram, Facebook, YouTube and other links (leave "" to hide)
   socials: {
     instagram: "",
@@ -115,19 +114,19 @@ export const ministries = {
       name: "Women of Faith",
       text:
         "A community encouraging women to grow spiritually, strengthen one another and fulfil their God-given purpose.",
-      image: "worshipper",
+      image: "women-of-faith",
     },
     {
       name: "Youthilized",
       text:
         "Our youth and Gen Z expression, designed to encourage young people to discover their identity in Christ, develop their gifts and live out their faith confidently.",
-      image: "drummer",
+      image: "youth-studio",
     },
     {
       name: "Beautiful Feet",
       text:
         "An outreach and evangelism expression focused on sharing the love of Christ, reaching people and serving communities.",
-      image: "gathering-hall",
+      image: "outreach-drumming",
     },
   ],
 } as const;
@@ -194,11 +193,21 @@ export const leadership = {
   ],
 };
 
+// Theme for the year (from the client's 2027 poster). Update or remove at the end of 2027.
+export const theme = {
+  eyebrow: "Our 2027 Theme",
+  title: "The Year of Revival",
+  verse: "I will build My church, and the gates of Hades shall not prevail against it.",
+  reference: "Matthew 16:18b",
+  poster: "/images/theme-2027.jpg",
+  posterAlt: "The Worship Tribe 2027 poster: The Year of Revival, with people walking into a church at sunrise",
+};
+
 // "About Rev. Seyi Israel" section (copy supplied by the client, 30 Dec 2026).
 export const pastor = {
   eyebrow: "Our Founder",
   title: "About Rev. Seyi Israel",
-  photo: "/images/leaders/rev-seyi-israel-lectern.jpg",
+  photo: "/images/leaders/seyi-israel-founder.jpg",
   paragraphs: [
     "Rev. Seyi Israel is a Christian minister, pastor, worship leader and the founder of The Worship Tribe, a ministry established with a passion for creating an atmosphere where people can encounter God through authentic worship, the Word and the ministry of the Holy Spirit.",
     "With a heart devoted to God's presence and a commitment to the advancement of the Gospel, Rev. Seyi Israel carries a vision of seeing lives transformed, hearts renewed and believers drawn into a deeper relationship with Jesus Christ.",

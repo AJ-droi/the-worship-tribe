@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Photo from "./Photo";
 import { Calendar, Clock, Pin } from "./Icons";
 import { gatherings } from "@/content/site";
@@ -43,14 +42,6 @@ export default function Gatherings() {
               {o.note && <p className="gather-note">{o.note}</p>}
             </article>
           ))}
-        </div>
-
-        <div className="flyer reveal">
-          <Image src="/images/sunday-flyer.jpg" alt="Flyer: Join us every Sunday evening, 5pm to 7pm, at Baby People, 3 Forman Street, DE1 1JQ" width={1080} height={1335} sizes="(max-width: 768px) 100vw, 360px" />
-          <div>
-            <p className="eyebrow gold">Join us</p>
-            <p className="flyer-big">Every Sunday evening.<br />Come as you are.</p>
-          </div>
         </div>
       </div>
     </section>

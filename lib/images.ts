@@ -16,6 +16,9 @@ export const images = {
   "welcome-conversation": { src: "/images/welcome-conversation.jpg", alt: "A minister and a member speaking with microphones while a musician plays the keyboard", position: "center 40%" },
   "love-feast-message": { src: "/images/love-feast-message.jpg", alt: "A minister speaking to families seated at tables during a gathering", position: "center" },
   "love-feast-hall": { src: "/images/love-feast-hall.jpg", alt: "The Worship Tribe family sharing a meal together around tables", position: "center" },
+  "youth-studio": { src: "/images/youth-studio.jpg", alt: "Young people writing music together in a studio with a guitar and notebook", position: "right center" },
+  "outreach-drumming": { src: "/images/outreach-drumming.jpg", alt: "Children and adults sharing a drumming circle outdoors", position: "center" },
+  "women-of-faith": { src: "/images/women-of-faith.jpg", alt: "A woman singing in worship with her hand raised", position: "center 20%" },
 } as const;
 
 export type ImageKey = keyof typeof images;

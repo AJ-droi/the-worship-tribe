@@ -24,7 +24,7 @@ npm run build && npm start
 | Privacy page | `app/privacy/page.tsx` (draft — client to review) |
 | Original copy | `copy.md` |
 
-Page order: Hero → About Rev. Seyi Israel → Welcome → What We Do (ministry slider) → Who We Are / Vision / Mission →
+Page order: Hero → Welcome → 2027 Theme → About Rev. Seyi Israel → What We Do (ministry slider) → Who We Are / Vision / Mission →
 Core Values → Services & Gatherings → Leadership → Multicultural Family → Get Involved →
 Media & Resources → Prayer Requests → Contact (map) → closing call to action → Footer.
 
@@ -41,7 +41,7 @@ Until these are set the form shows a friendly "couldn't send" message.
 
 ## Still needed from the client (marked TODO in `content/site.ts`)
 
-- Official email address and social links (Instagram, Facebook, YouTube…) — hidden until added
+- Social links (Instagram, Facebook, YouTube…) — hidden until added
 - Dates for 1st Friday Prayer and Worship
 - Link for Messages and Teachings (card says "Coming soon")
 - The real domain (`site.url`, used for social previews)
