@@ -17,15 +17,15 @@ npm run build && npm start
 | --- | --- |
 | All text (edit here) | `content/site.ts` |
 | Photos + alt text | `public/images/`, `lib/images.ts` |
-| Photo Gallery page | `app/gallery/page.tsx`; photos in `public/images/gallery/`, listed in `content/site.ts` (`gallery`) |
+| Photo Gallery folders | `app/gallery/`; photos in `public/images/gallery/`, folders listed in `content/site.ts` (`gallery.folders`) |
 | Logo | `public/logo-mark.png`, `public/logo-full.png` (cut from the Sunday flyer) |
 | Colours & styling | `app/globals.css` (`:root` variables) |
 | Prayer request form | `components/PrayerForm.tsx` → `app/api/prayer/route.ts` |
 | Privacy page | `app/privacy/page.tsx` (draft — client to review) |
 | Original copy | `copy.md` |
 
-Page order: Hero → Welcome → 2027 Theme → Who We Are / Vision / Mission → Core Values →
-What We Do (ministry slider) → Services & Gatherings → Leadership → About Rev. Seyi Israel → Multicultural Family → Get Involved →
+Page order: Hero → 2027 Theme → Welcome → Who We Are / Vision / Mission → Core Values →
+What We Do (ministry slider) → Multicultural Family → Services & Gatherings → Photo Gallery → Leadership → About Rev. Seyi Israel → Get Involved →
 Media & Resources → Prayer Requests → Contact (map) → closing call to action → Footer.
 
 ## Prayer request emails

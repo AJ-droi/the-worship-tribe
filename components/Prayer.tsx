@@ -1,6 +1,6 @@
-import Photo from "./Photo";
+import Image from "next/image";
 import PrayerForm from "./PrayerForm";
-import { prayer } from "@/content/site";
+import { prayer, site } from "@/content/site";
 
 export default function Prayer() {
   return (
@@ -10,7 +10,9 @@ export default function Prayer() {
           <p className="eyebrow">{prayer.eyebrow}</p>
           <h2>{prayer.title}</h2>
           {prayer.paragraphs.map((p) => <p key={p}>{p}</p>)}
-          <Photo name="prayer-group" className="ratio-4x3 prayer-photo" />
+          <div className="prayer-logo">
+            <Image src="/logo-full.png" alt={`${site.name} logo`} width={278} height={239} />
+          </div>
         </div>
         <div className="reveal">
           <PrayerForm />

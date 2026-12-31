@@ -14,7 +14,7 @@ export default function Multicultural() {
           <p>{multicultural.paragraphs[3]}</p>
         </div>
         <div className="split-media stack reveal">
-          <Photo name="testimony" className="ratio-4x3" />
+          <Photo name="prayer-group" className="ratio-4x3" />
           <Photo name="love-feast-message" className="ratio-4x3" />
         </div>
       </div>

@@ -27,7 +27,6 @@ export default function Leadership() {
               <div className="leader-body">
                 <h3>{p.name}</h3>
                 <p className="leader-role">{p.role}</p>
-                {p.bio && <p>{p.bio}</p>}
               </div>
             </article>
           ))}

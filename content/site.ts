@@ -25,6 +25,7 @@ export const nav = [
   { label: "Gatherings", href: "/#gatherings" },
   { label: "Leadership", href: "/#leadership" },
   { label: "Get Involved", href: "/#involved" },
+  { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/#contact" },
 ];
 
@@ -112,7 +113,7 @@ export const ministries = {
       name: "Saviours Team",
       text:
         "A prayer and intercession community committed to standing in the gap, praying for individuals, families, the Church and communities.",
-      image: "prayer-group",
+      image: "saviours-team",
     },
     {
       name: "Women of Faith",
@@ -184,20 +185,16 @@ export const leadership = {
     {
       name: "Rev. Seyi Israel",
       role: "Founder and Lead Minister",
-      bio:
-        "Rev. Seyi Israel is a pastor, teacher, worship leader, singer and songwriter with a passion for God's presence and raising authentic worshippers. He leads The Worship Tribe with a vision to build a community rooted in worship, prayer, the Word of God and genuine Christian fellowship.",
       photo: "/images/leaders/seyi-israel.jpg",
     },
     {
       name: "Rev. Emmanuel Awipi",
       role: "Worship Tribe Music Lead",
-      bio: "Provides leadership for the music and worship expression of the ministry.",
       photo: "/images/leaders/emmanuel-awipi.jpg",
     },
     {
       name: "Pastor Labi Mebude",
       role: "Chairman, Board of Trustees",
-      bio: "", // TODO: add a short bio
       photo: "/images/leaders/labi-mebude.jpg",
     },
   ],
@@ -291,25 +288,60 @@ export const media = {
   // TODO: add a link for Messages and Teachings. Cards without a link show "Coming soon".
 } as const;
 
-// Photos on /gallery, shown in this order. Files live in public/images/gallery.
+// Gallery folders: /gallery lists them, /gallery/<slug> shows the photos in this order.
+// The first photo is the folder cover unless `cover` is set. Files live in public/images/gallery.
 export const gallery = {
   eyebrow: "Photo Gallery",
-  title: "Christmas Dinner & Love Feast Service",
-  intro: "Memories from our gatherings and events.",
-  photos: [
-    { src: "/images/gallery/gallery-1.jpg", width: 1600, height: 900, alt: "Families eating together around a table" },
-    { src: "/images/gallery/gallery-2.jpg", width: 1086, height: 1448, alt: "Jollof rice, chicken and drinks laid out on the serving table" },
-    { src: "/images/gallery/gallery-3.jpg", width: 1600, height: 900, alt: "Children sitting together enjoying their meal" },
-    { src: "/images/gallery/gallery-4.jpg", width: 1086, height: 1448, alt: "Two men greeting each other with a handshake" },
-    { src: "/images/gallery/gallery-5.jpg", width: 1448, height: 1086, alt: "A leader greeting guests at their table" },
-    { src: "/images/gallery/gallery-6.jpg", width: 1448, height: 1086, alt: "Members talking together beside a table" },
-    { src: "/images/gallery/gallery-7.jpg", width: 1086, height: 1448, alt: "A leader sharing a high five with a young person" },
-    { src: "/images/gallery/gallery-8.jpg", width: 1086, height: 1448, alt: "A full room of guests listening during the meal" },
-    { src: "/images/gallery/gallery-9.jpg", width: 1086, height: 1448, alt: "A speaker with a microphone at the lectern" },
-    { src: "/images/gallery/gallery-10.jpg", width: 1448, height: 1086, alt: "A speaker addressing guests from the front, with a keyboard player behind" },
-    { src: "/images/gallery/gallery-11.jpg", width: 1448, height: 1086, alt: "A leader speaking to families seated at tables" },
-    { src: "/images/gallery/gallery-12.jpg", width: 1448, height: 1086, alt: "A leader shaking hands with a guest at the table" },
-    { src: "/images/gallery/gallery-13.jpg", width: 1200, height: 1599, alt: "Flyer: Worship Tribe invites you to Christmas Dinner and Love Feast Service, Sunday 20th December 2026, 5:00 pm to 7:00 pm, Baby People, 3 Forman Street, Derby, DE1 1JQ" },
+  title: "Memories from our gatherings and events",
+  intro: "Choose a folder to see the photos.",
+  folders: [
+    {
+      slug: "sunday-night-service",
+      title: "Sunday Night Service",
+      cover: 0,
+      photos: [
+        { src: "/images/gallery/sunday-1.jpg", width: 1529, height: 688, alt: "The congregation in prayer as a minister leads from the lectern" },
+        { src: "/images/gallery/sunday-2.jpg", width: 1352, height: 768, alt: "Singers and musicians leading worship" },
+        { src: "/images/gallery/sunday-3.jpg", width: 1200, height: 896, alt: "Ministers praying for members of the congregation" },
+        { src: "/images/gallery/sunday-4.jpg", width: 921, height: 1632, alt: "A minister teaching from the lectern" },
+        { src: "/images/gallery/sunday-5.jpg", width: 768, height: 1024, alt: "A speaker addressing the congregation with a microphone" },
+        { src: "/images/gallery/sunday-6.jpg", width: 1363, height: 768, alt: "A minister preaching while an interpreter speaks beside him" },
+        { src: "/images/gallery/sunday-7.jpg", width: 1918, height: 1080, alt: "A drummer playing during worship" },
+        { src: "/images/gallery/sunday-8.jpg", width: 1368, height: 768, alt: "The congregation standing together in prayer" },
+      ],
+    },
+    {
+      slug: "christmas-dinner",
+      title: "Christmas Dinner & Love Feast Service",
+      cover: 7,
+      photos: [
+        { src: "/images/gallery/gallery-1.jpg", width: 1600, height: 900, alt: "Families eating together around a table" },
+        { src: "/images/gallery/gallery-2.jpg", width: 1086, height: 1448, alt: "Jollof rice, chicken and drinks laid out on the serving table" },
+        { src: "/images/gallery/gallery-3.jpg", width: 1600, height: 900, alt: "Children sitting together enjoying their meal" },
+        { src: "/images/gallery/gallery-4.jpg", width: 1086, height: 1448, alt: "Two men greeting each other with a handshake" },
+        { src: "/images/gallery/gallery-5.jpg", width: 1448, height: 1086, alt: "A leader greeting guests at their table" },
+        { src: "/images/gallery/gallery-6.jpg", width: 1448, height: 1086, alt: "Members talking together beside a table" },
+        { src: "/images/gallery/gallery-7.jpg", width: 1086, height: 1448, alt: "A leader sharing a high five with a young person" },
+        { src: "/images/gallery/gallery-8.jpg", width: 1086, height: 1448, alt: "A full room of guests listening during the meal" },
+        { src: "/images/gallery/gallery-9.jpg", width: 1086, height: 1448, alt: "A speaker with a microphone at the lectern" },
+        { src: "/images/gallery/gallery-10.jpg", width: 1448, height: 1086, alt: "A speaker addressing guests from the front, with a keyboard player behind" },
+        { src: "/images/gallery/gallery-11.jpg", width: 1448, height: 1086, alt: "A leader speaking to families seated at tables" },
+        { src: "/images/gallery/gallery-12.jpg", width: 1448, height: 1086, alt: "A leader shaking hands with a guest at the table" },
+        { src: "/images/gallery/gallery-13.jpg", width: 1200, height: 1599, alt: "Flyer: Worship Tribe invites you to Christmas Dinner and Love Feast Service, Sunday 20th December 2026, 5:00 pm to 7:00 pm, Baby People, 3 Forman Street, Derby, DE1 1JQ" },
+      ],
+    },
+    {
+      slug: "worship-and-fellowship",
+      title: "Worship and Fellowship",
+      cover: 0,
+      photos: [
+        { src: "/images/gallery/worship-1.jpg", width: 1784, height: 882, alt: "Two worship leaders singing on stage with the band" },
+        { src: "/images/gallery/worship-2.jpg", width: 1289, height: 1220, alt: "A worship leader singing into a microphone" },
+        { src: "/images/gallery/worship-3.jpg", width: 1666, height: 944, alt: "A woman worshipping with her hand raised" },
+        { src: "/images/gallery/worship-4.jpg", width: 1376, height: 768, alt: "A minister speaking beside two members of the congregation" },
+        { src: "/images/gallery/worship-5.jpg", width: 1080, height: 802, alt: "A minister and two members standing hand in hand at the front" },
+      ],
+    },
   ],
 };
 
@@ -335,6 +367,7 @@ export const contact = {
     "Whether you want to visit, connect, ask a question, share a testimony or learn more about The Worship Tribe, we would be delighted to hear from you.",
   venueTitle: "Our Gathering Venue",
   venue: "Baby People, 3 Forman Street, Derby, DE1 1JQ, United Kingdom.",
+  addressLines: ["Baby People", "3 Forman Street", "Derby DE1 1JQ", "United Kingdom"], // footer
   serviceTitle: "Sunday Night Service",
   service: "Every Sunday, 5:00 pm – 7:00 pm.",
   mapQuery: "Baby People, 3 Forman Street, Derby DE1 1JQ",

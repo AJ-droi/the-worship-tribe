@@ -12,7 +12,7 @@ export default function Welcome() {
           <a href="#gatherings" className="btn btn-dark">Plan your visit</a>
         </div>
         <div className="split-media reveal">
-          <Photo name="love-feast-hall" className="ratio-4x3" />
+          <Photo name="sunday-gathering" className="ratio-4x3" />
         </div>
       </div>
     </section>

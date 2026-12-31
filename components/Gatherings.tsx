@@ -16,7 +16,7 @@ export default function Gatherings() {
 
         <div className="service reveal">
           <div className="service-media">
-            <Photo name="worship-team" className="ratio-16x10" sizes="(max-width: 900px) 100vw, 60vw" />
+            <Photo name="sunday-gathering" className="ratio-16x10" sizes="(max-width: 900px) 100vw, 60vw" />
           </div>
           <div className="service-info">
             <ul className="meta">

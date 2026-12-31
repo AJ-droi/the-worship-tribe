@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
-import GalleryGrid from "@/components/GalleryGrid";
+import GalleryFolders from "@/components/GalleryFolders";
 import { gallery } from "@/content/site";
 
-export const metadata: Metadata = { title: "Photo Gallery", description: gallery.intro };
+export const metadata: Metadata = { title: "Photo Gallery", description: gallery.title };
 
 export default function GalleryPage() {
   return (
@@ -15,10 +15,7 @@ export default function GalleryPage() {
           <p className="eyebrow">{gallery.eyebrow}</p>
           <h1>{gallery.title}</h1>
           <p>{gallery.intro}</p>
-          <GalleryGrid photos={gallery.photos} />
-          <div className="btn-row">
-            <a href="/" className="btn btn-dark">Back to home</a>
-          </div>
+          <GalleryFolders eager />
         </div>
       </main>
       <Footer />

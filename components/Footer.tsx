@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <Image src="/logo-full.png" alt={site.name} width={139} height={120} />
+          <Image src="/logo-full.png" alt={site.name} width={278} height={239} />
           <p>{site.tagline}</p>
           <Socials />
         </div>
@@ -20,14 +20,18 @@ export default function Footer() {
         </nav>
         <div>
           <h3>Visit us</h3>
-          <p>{contact.venue}</p>
-          <p>{contact.service}</p>
-          {site.email && <p><a href={`mailto:${site.email}`}>{site.email}</a></p>}
+          <ul>
+            {contact.addressLines.map((l) => <li key={l}>{l}</li>)}
+            <li className="footer-gap">{contact.service}</li>
+            {site.email && <li><a href={`mailto:${site.email}`}>{site.email}</a></li>}
+          </ul>
         </div>
       </div>
-      <div className="container footer-bottom">
-        <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
-        <a href="/privacy">Privacy Policy</a>
+      <div className="container">
+        <div className="footer-bottom">
+          <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+          <a href="/privacy">Privacy Policy</a>
+        </div>
       </div>
     </footer>
   );
